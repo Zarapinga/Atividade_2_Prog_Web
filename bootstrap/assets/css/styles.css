@@ -1,0 +1,67 @@
+/* Estilização da imagem de perfil */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgba(128, 128, 128, 0.2); /* Borda neutra translúcida */
+}
+
+/* Ajuste de rolagem para âncoras (evita que o título fique sob a navbar fixa) */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Caixa de Destaque (Featured Box) para Modo Diurno e Noturno */
+.featured-box {
+    background-color: var(--bs-tertiary-bg); /* Cor de fundo sutil no modo claro */
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+    border: 1px solid var(--bs-border-color-translucent);
+    box-shadow: var(--bs-box-shadow-sm);
+    transition: all 0.3s ease;
+}
+
+/* Transições suaves para a página e cards */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card {
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================================
+   MELHORIAS DE CONTRASTE PARA O MODO ESCURO
+   ========================================= */
+
+/* Ajustes específicos da Caixa de Destaque para o Modo Noturno */
+[data-bs-theme="dark"] .featured-box {
+    background-color: rgba(255, 255, 255, 0.05); /* Fundo translúcido no escuro */
+    border-color: var(--bs-gray-800);
+    color: var(--bs-light) !important; /* Texto branco para máximo contraste */
+}
+
+/* Destaca os cards de Habilidades e Projetos com um tom mais claro que o fundo */
+[data-bs-theme="dark"] .card {
+    background-color: var(--bs-gray-800);
+    border: 1px solid var(--bs-gray-700) !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important; /* Sombra um pouco mais forte no escuro */
+}
+
+/* Cria o efeito de "caixa" no botão do GitHub e melhora a visibilidade do texto */
+[data-bs-theme="dark"] .btn-outline-secondary {
+    color: var(--bs-gray-300) !important; /* Um cinza bem claro, quase branco */
+    border-color: var(--bs-gray-600);
+}
+
+/* Efeito de hover (ao passar o rato) para os botões secundários no modo escuro */
+[data-bs-theme="dark"] .btn-outline-secondary:hover {
+    color: var(--bs-white) !important;
+    background-color: var(--bs-gray-700);
+    border-color: var(--bs-gray-500);
+}

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Tailwind CSS</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        /* global tailwind */
+        // noinspection JSUnresolvedReference
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6', // Azul similar ao do Bootstrap
+                        primaryDark: '#2563eb'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Pequeno ajuste para a imagem de perfil */
+        .profile-img {
+            border: 4px solid rgba(128, 128, 128, 0.2);
+        }
+        /* Ajuste de scroll para navbar fixa */
+        section {
+            scroll-margin-top: 80px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-200 transition-colors duration-300 font-sans">
+
+<nav class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+        <div class="flex justify-between items-center h-16">
+            <a href="#top" class="font-semibold text-lg flex items-center gap-2 text-gray-900 dark:text-white">
+                <i class="fa-solid fa-terminal text-primary"></i> Portfolio
+            </a>
+
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#sobre" class="hover:text-primary transition-colors">Sobre</a>
+                <a href="#habilidades" class="hover:text-primary transition-colors">Habilidades</a>
+                <a href="#projetos" class="hover:text-primary transition-colors">Projetos</a>
+                <a href="#contato" class="hover:text-primary transition-colors">Contato</a>
+
+                <button id="themeToggle" class="p-2 rounded-md border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                    <i class="fa-solid fa-moon text-gray-600 dark:text-gray-300"></i>
+                </button>
+            </div>
+
+            <div class="md:hidden flex items-center gap-4">
+                <button id="themeToggleMobile" class="p-2 rounded-md border border-gray-300 dark:border-gray-700">
+                    <i class="fa-solid fa-moon text-gray-600 dark:text-gray-300"></i>
+                </button>
+                <button id="mobileMenuBtn" class="text-gray-600 dark:text-gray-300 text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 px-4 pt-2 pb-4 space-y-2">
+        <a href="#sobre" class="block py-2 hover:text-primary">Sobre</a>
+        <a href="#habilidades" class="block py-2 hover:text-primary">Habilidades</a>
+        <a href="#projetos" class="block py-2 hover:text-primary">Projetos</a>
+        <a href="#contato" class="block py-2 hover:text-primary">Contato</a>
+    </div>
+</nav>
+
+<header id="top" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-8">
+            <div class="w-full lg:w-1/3 flex flex-col items-center">
+                <img class="profile-img w-48 h-48 rounded-full object-cover shadow-md" src="assets/img/foto.jpg" alt="Foto de perfil">
+                <div class="mt-4 flex gap-2">
+                    <span class="bg-primary text-white text-xs font-semibold px-2.5 py-1 rounded-full">Ciência da Computação</span>
+                    <span class="bg-gray-600 text-white text-xs font-semibold px-2.5 py-1 rounded-full">DevOps</span>
+                </div>
+            </div>
+            <div class="w-full lg:w-2/3">
+                <h1 class="text-4xl font-bold mb-4 text-gray-900 dark:text-white">Olá! Eu sou o <span class="text-primary">Raul</span>! Prazer!</h1>
+
+                <p class="text-lg text-gray-600 dark:text-gray-200 mb-6 bg-gray-100 dark:bg-white/5 p-5 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm transition-colors">
+                    Focado em sistemas de alta concorrência com Golang, automação de infraestrutura e entusiasta de desenvolvimento de jogos indie.
+                </p>
+
+                <div class="flex flex-wrap gap-3">
+                    <a href="#projetos" class="bg-primary hover:bg-primaryDark text-white px-5 py-2.5 rounded-md font-medium transition-colors">Ver Projetos</a>
+                    <a href="https://github.com/raulsoares2000" target="_blank" class="border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-700 dark:text-gray-300 px-5 py-2.5 rounded-md font-medium transition-colors flex items-center">
+                        <i class="fa-brands fa-github mr-2"></i>GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4">
+    <section id="sobre" class="py-12">
+        <h2 class="text-2xl font-semibold mb-6 pb-2 border-b border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white">Sobre Mim</h2>
+        <div class="flex flex-col md:flex-row gap-6">
+            <div class="w-full md:w-2/3">
+                <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Estudante do curso de graduação de Ciência da Computação da Universidade Federal de Lavras (UFLA). Especializado
+                    em Golang (Go), e com forte proficiência nas seguintes áreas da computação: Ciência de Dados, Machine Learning, Engenharia de Software, DevOps, Redes de Computadores, Desenvolvimento de Jogos e Desenvolvimento Backend.
+                </p>
+            </div>
+            <div class="w-full md:w-1/3">
+                <div class="bg-gray-100 dark:bg-gray-800 p-5 rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm">
+                    <h3 class="font-semibold text-gray-900 dark:text-white flex items-center gap-2 mb-2">
+                        <i class="fa-solid fa-language text-primary"></i> Idiomas
+                    </h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Português (Nativo)<br>Inglês (C1 - Avançado)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="py-12">
+        <h2 class="text-2xl font-semibold mb-6 pb-2 border-b border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white">Habilidades Técnicas</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:-translate-y-1 transition-transform duration-300">
+                <h3 class="font-semibold text-primary mb-2">Backend</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-300">Golang (Avançado), Python (FastAPI), Redis.</p>
+            </div>
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:-translate-y-1 transition-transform duration-300">
+                <h3 class="font-semibold text-primary mb-2">DevOps</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-300">Kubernetes, Docker, Terraform, GitLab CI/CD, GCP.</p>
+            </div>
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:-translate-y-1 transition-transform duration-300">
+                <h3 class="font-semibold text-primary mb-2">Ciência de Dados & ML</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-300">PyTorch, TensorFlow, Scikit-learn, Optuna.</p>
+            </div>
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:-translate-y-1 transition-transform duration-300">
+                <h3 class="font-semibold text-primary mb-2">Game Dev</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-300">Godot Engine, LÖVE (Lua), Pixel Art (Aseprite).</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="projetos" class="py-12">
+        <h2 class="text-2xl font-semibold mb-6 pb-2 border-b border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white">Projetos em Destaque</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm flex flex-col hover:-translate-y-1 transition-transform duration-300">
+                <h5 class="font-semibold text-lg text-gray-900 dark:text-white mb-2">Rate Limiter Middleware</h5>
+                <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Middleware distribuído usando Redis e o algoritmo Token Bucket para controle de tráfego.</p>
+                <div class="mb-4 space-x-2">
+                    <span class="bg-gray-800 dark:bg-gray-700 text-white text-xs px-2 py-1 rounded">Go</span>
+                    <span class="bg-gray-800 dark:bg-gray-700 text-white text-xs px-2 py-1 rounded">Redis</span>
+                </div>
+                <div class="mt-auto">
+                    <a href="https://github.com/raulsoares2000/goexpert-desafio-rate-limiter" target="_blank" rel="noopener noreferrer" class="block w-full text-center border border-gray-300 dark:border-gray-600 hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-200 py-2 rounded-md transition-colors text-sm font-medium">
+                        <i class="fa-brands fa-github mr-1"></i> Ver Repositório
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm flex flex-col hover:-translate-y-1 transition-transform duration-300">
+                <h5 class="font-semibold text-lg text-gray-900 dark:text-white mb-2">CLI Stress Tester</h5>
+                <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Ferramenta de teste de carga concorrente desenvolvida com a biblioteca Cobra.</p>
+                <div class="mb-4 space-x-2">
+                    <span class="bg-gray-800 dark:bg-gray-700 text-white text-xs px-2 py-1 rounded">Go</span>
+                    <span class="bg-gray-800 dark:bg-gray-700 text-white text-xs px-2 py-1 rounded">Concurrency</span>
+                </div>
+                <div class="mt-auto">
+                    <a href="https://github.com/raulsoares2000/goexpert-desafio-stress-test" target="_blank" rel="noopener noreferrer" class="block w-full text-center border border-gray-300 dark:border-gray-600 hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-200 py-2 rounded-md transition-colors text-sm font-medium">
+                        <i class="fa-brands fa-github mr-1"></i> Ver Repositório
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contato" class="py-16 text-center">
+        <h2 class="text-2xl font-semibold mb-6 text-gray-900 dark:text-white">Vamos Conversar?</h2>
+        <div class="flex justify-center gap-6">
+            <a href="mailto:raul.carvalho1@estudante.ufla.br" class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">
+                <i class="fa-solid fa-envelope text-4xl"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/raulsoares2000/" target="_blank" class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">
+                <i class="fa-brands fa-linkedin text-4xl"></i>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer class="py-6 border-t border-gray-200 dark:border-gray-800 text-center">
+    <p class="text-sm text-gray-500 dark:text-gray-400">© <span id="year"></span> - Desenvolvido para a disciplina Programação Web - GAC116 (UFLA)</p>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Conversão explícita para String para o WebStorm
+        const currentYear = new Date().getFullYear().toString();
+        const yearElement = document.getElementById('year');
+        if (yearElement) {
+            yearElement.textContent = currentYear;
+        }
+
+        const html = document.documentElement;
+        const themeBtns = [document.getElementById('themeToggle'), document.getElementById('themeToggleMobile')];
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        const updateIcon = (isDark) => {
+            themeBtns.forEach(btn => {
+                if(!btn) return;
+                const icon = btn.querySelector('i');
+                if (isDark) {
+                    icon.classList.remove('fa-moon');
+                    icon.classList.add('fa-sun');
+                } else {
+                    icon.classList.remove('fa-sun');
+                    icon.classList.add('fa-moon');
+                }
+            });
+        };
+
+        const toggleTheme = () => {
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+                updateIcon(false);
+            } else {
+                html.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+                updateIcon(true);
+            }
+        };
+
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+            updateIcon(true);
+        } else {
+            updateIcon(false);
+        }
+
+        themeBtns.forEach(btn => {
+            if(btn) btn.addEventListener('click', toggleTheme);
+        });
+
+        if(mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    });
+</script>
+</body>
+</html>

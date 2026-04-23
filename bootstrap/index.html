@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Ciência da Computação UFLA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-body">
+<nav class="navbar navbar-expand-lg border-bottom bg-body sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-semibold" href="#top">
+            <i class="fa-solid fa-terminal me-2"></i>Portfolio
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navContent">
+            <ul class="navbar-nav ms-auto gap-lg-1">
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div class="ms-lg-3 d-flex align-items-center gap-2 py-2 py-lg-0">
+                <button id="themeToggle" class="btn btn-outline-secondary btn-sm" type="button">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<header id="top" class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-12 col-lg-4 text-center">
+                <img class="profile-img shadow-sm" src="assets/img/foto.jpg" alt="Foto de perfil">
+                <div class="mt-3">
+                    <span class="badge text-bg-primary me-1">Ciência da Computação</span>
+                    <span class="badge text-bg-secondary">DevOps</span>
+                </div>
+            </div>
+            <div class="col-12 col-lg-8">
+                <h1 class="display-6 fw-semibold mb-3">Olá! Eu sou o <span class="text-primary">Raul</span>! Prazer!</h1>
+                <p class="lead text-secondary mb-4 featured-box">
+                    Focado em sistemas de alta concorrência com Golang, automação de infraestrutura e entusiasta de desenvolvimento de jogos indie.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-primary" href="#projetos">Ver Projetos</a>
+                    <a class="btn btn-outline-secondary" href="https://github.com/raulsoares2000" target="_blank"><i class="fa-brands fa-github me-2"></i>GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <section id="sobre" class="py-5">
+        <h2 class="h4 border-bottom pb-2">Sobre Mim</h2>
+        <div class="row g-4">
+            <div class="col-md-8">
+                <p>Estudante do curso de graduação de Ciência da Computação da Universidade Federal de Lavras (UFLA). Especializado
+                    em Golang (Go), e com forte proficiência nas seguintes áreas da computação: Ciência de Dados, Machine Learning, Engenharia de Software
+                    , DevOps, Redes de Computadores, Desenvolvimento de Jogos e Desenvolvimento Backend.</p>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-body-tertiary border-0 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h6"><i class="fa-solid fa-language me-2"></i>Idiomas</h3>
+                        <p class="small mb-0">Português (Nativo)<br>Inglês (C1 - Avançado)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="py-5">
+        <h2 class="h4 border-bottom pb-2">Habilidades Técnicas</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h6 text-primary">Backend</h3>
+                        <p class="small">Golang (Avançado), Python (FastAPI), Redis.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h6 text-primary">DevOps</h3>
+                        <p class="small">Kubernetes, Docker, Terraform, GitLab CI/CD, GCP.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h6 text-primary">Ciência de Dados & ML</h3>
+                        <p class="small">PyTorch, TensorFlow, Scikit-learn, Optuna.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h6 text-primary">Game Dev</h3>
+                        <p class="small">Godot Engine, LÖVE (Lua), Pixel Art (Aseprite).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="py-5">
+        <h2 class="h4 border-bottom pb-2">Projetos em Destaque</h2>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Rate Limiter Middleware</h5>
+                        <p class="card-text small text-secondary">Middleware distribuído usando Redis e o algoritmo Token Bucket para controle de tráfego.</p>
+                        <div class="mb-3">
+                            <span class="badge text-bg-dark">Go</span> <span class="badge text-bg-dark">Redis</span>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://github.com/raulsoares2000/goexpert-desafio-rate-limiter" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary w-100">
+                                <i class="fa-brands fa-github me-1"></i> Ver Repositório
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">CLI Stress Tester</h5>
+                        <p class="card-text small text-secondary">Ferramenta de teste de carga concorrente desenvolvida com a biblioteca Cobra.</p>
+                        <div class="mb-3">
+                            <span class="badge text-bg-dark">Go</span> <span class="badge text-bg-dark">Concurrency</span>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://github.com/raulsoares2000/goexpert-desafio-stress-test" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary w-100">
+                                <i class="fa-brands fa-github me-1"></i> Ver Repositório
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5 text-center">
+        <h2 class="h4 mb-4">Vamos Conversar?</h2>
+        <div class="d-flex justify-content-center gap-4">
+            <a href="mailto:raul.carvalho1@estudante.ufla.br" class="text-decoration-none"><i class="fa-solid fa-envelope fs-3"></i></a>
+            <a href="https://www.linkedin.com/in/raulsoares2000/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-linkedin fs-3"></i></a>
+        </div>
+    </section>
+</main>
+
+<footer class="py-4 border-top text-center">
+    <p class="small text-secondary mb-0">© <span id="year"></span> - Desenvolvido para a disciplina Programação Web - GAC116 (UFLA)</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
